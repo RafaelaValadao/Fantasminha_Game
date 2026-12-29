@@ -53,3 +53,16 @@ The characters, texts and art of Fantasminha belong to the author. Talk to her b
 ---
 💜 🖤 👻 💀 ⚰️ 🕯️ 🌙 🖤 💜
 *rest in peace... but only after you find out who you were* 🪦
+
+## 💻 Minimum requirements
+
+For the Windows standalone version (in development):
+
+- **OS:** Windows 10 or 11 (64-bit)
+- **Processor:** dual-core 1.6 GHz or better
+- **Memory:** 4 GB RAM
+- **Graphics:** integrated graphics (Intel HD Graphics or equivalent)
+- **Storage:** 300 MB available space
+- **Internet:** not required to play — the game runs fully offline and your save stays on your own PC 🖤
+
+Fantasminha is a tiny pixel-art game drawn entirely in code, with no heavy assets — if your PC runs Windows 10, it almost certainly runs him. 👻
