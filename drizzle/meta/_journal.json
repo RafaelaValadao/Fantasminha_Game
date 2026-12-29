@@ -1,0 +1,461 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797978613164,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797978613164,
+      "tag": "0002_mundinho_do_fantasminha",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1797980101716,
+      "tag": "0003_cenarios_e_objetos_persistentes",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1797980101716,
+      "tag": "0004_pensamentos_logs",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1797980912307,
+      "tag": "0005_contadores_de_novidades_das_abas",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1797981217434,
+      "tag": "0006_livro_do_fantasma_gostos_e_pensamentos_detalhados",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1797982934540,
+      "tag": "0007_marca_texto_roxo_identidade",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1797984727458,
+      "tag": "0008_impulsos_projetos_e_microdescobertas",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1797985802610,
+      "tag": "0009_maos_bolsa_e_alcance_dos_objetos",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1797987337857,
+      "tag": "0010_rascunho_de_historia_e_fragmento_de_memoria",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1797987999954,
+      "tag": "0011_reacoes_perpetuas_pensamentos_historias",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "6",
+      "when": 1797989800933,
+      "tag": "0012_feedback_felicidade_genero_e_afinidades",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "6",
+      "when": 1797989994241,
+      "tag": "0013_mortuario_espontanea_vs_resposta",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "6",
+      "when": 1797993034482,
+      "tag": "0014_adjetivos_da_personalidade_inicial",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "6",
+      "when": 1797994739157,
+      "tag": "0015_progressao_marcos_capitulos_npcs",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "6",
+      "when": 1797994999960,
+      "tag": "0016_idade_e_morte_descobertas",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "6",
+      "when": 1797995182838,
+      "tag": "0017_familiares_diarios_encontros",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "6",
+      "when": 1797995383813,
+      "tag": "0018_quem_ele_era_oito_campos",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "6",
+      "when": 1797995593353,
+      "tag": "0019_final_todas_as_respostas",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "6",
+      "when": 1797997313325,
+      "tag": "0020_casinha_comodos_armario_guardiao_mestre",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "6",
+      "when": 1797999090416,
+      "tag": "0021_teste_travado_capela",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "6",
+      "when": 1798000656296,
+      "tag": "0022_soltar_fantasminha_da_capela",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "6",
+      "when": 1798002398586,
+      "tag": "0023_dia_de_30_minutos_reais",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "6",
+      "when": 1798003622365,
+      "tag": "0024_navy_guardi_da_caverna",
+      "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "6",
+      "when": 1798005635342,
+      "tag": "0025_tres_dicas_de_familiares_por_dia",
+      "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "6",
+      "when": 1798006790751,
+      "tag": "0026_contador_da_aba_objetos",
+      "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "6",
+      "when": 1798008230894,
+      "tag": "0027_verdade_unica_coerencia_das_dicas",
+      "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "6",
+      "when": 1798012108350,
+      "tag": "0028_guardiao_e_guardia_sempre_com_maiuscula",
+      "breakpoints": true
+    },
+    {
+      "idx": 28,
+      "version": "6",
+      "when": 1798012800689,
+      "tag": "0029_aba_fantasminhas_almas_arquivadas",
+      "breakpoints": true
+    },
+    {
+      "idx": 29,
+      "version": "6",
+      "when": 1798012931885,
+      "tag": "0030_fantasminhas_numero_objeto_mais_segurado",
+      "breakpoints": true
+    },
+    {
+      "idx": 30,
+      "version": "6",
+      "when": 1798013812962,
+      "tag": "0031_cenarios_do_backlog_liberados_nesta_run",
+      "breakpoints": true
+    },
+    {
+      "idx": 31,
+      "version": "6",
+      "when": 1798014434568,
+      "tag": "0032_feiticeiro_no_centro_da_margem_de_cima",
+      "breakpoints": true
+    },
+    {
+      "idx": 32,
+      "version": "6",
+      "when": 1798015395905,
+      "tag": "0033_feiticeiro_sem_dica",
+      "breakpoints": true
+    },
+    {
+      "idx": 33,
+      "version": "6",
+      "when": 1798015395905,
+      "tag": "0034_seu_pedro_preto",
+      "breakpoints": true
+    },
+    {
+      "idx": 34,
+      "version": "6",
+      "when": 1798053684745,
+      "tag": "0035_banco_de_respostas_e_historias",
+      "breakpoints": true
+    },
+    {
+      "idx": 35,
+      "version": "6",
+      "when": 1798055648647,
+      "tag": "0036_cais_liberado_nesta_run",
+      "breakpoints": true
+    },
+    {
+      "idx": 36,
+      "version": "6",
+      "when": 1798056673238,
+      "tag": "0037_npcs_do_backlog_silhuetas",
+      "breakpoints": true
+    },
+    {
+      "idx": 37,
+      "version": "6",
+      "when": 1798057802804,
+      "tag": "0038_sr_galo_sra_galinha",
+      "breakpoints": true
+    },
+    {
+      "idx": 38,
+      "version": "6",
+      "when": 1798058185962,
+      "tag": "0039_mestre_sem_pataco_e_pito",
+      "breakpoints": true
+    },
+    {
+      "idx": 39,
+      "version": "6",
+      "when": 1798059493759,
+      "tag": "0040_cidade_liberada_nesta_run",
+      "breakpoints": true
+    },
+    {
+      "idx": 40,
+      "version": "6",
+      "when": 1798059899982,
+      "tag": "0041_a_cidade_luxuosa_e_acesa",
+      "breakpoints": true
+    },
+    {
+      "idx": 41,
+      "version": "6",
+      "when": 1798063101533,
+      "tag": "0042_pausar_tempo",
+      "breakpoints": true
+    },
+    {
+      "idx": 42,
+      "version": "6",
+      "when": 1798064724415,
+      "tag": "0043_desmaio_por_falta_de_cuidados",
+      "breakpoints": true
+    },
+    {
+      "idx": 43,
+      "version": "6",
+      "when": 1798066457678,
+      "tag": "0044_espera_apos_necessidade_em_casa",
+      "breakpoints": true
+    },
+    {
+      "idx": 44,
+      "version": "6",
+      "when": 1798067461800,
+      "tag": "0045_barrinha_so_enche_na_area_do_objeto",
+      "breakpoints": true
+    },
+    {
+      "idx": 45,
+      "version": "6",
+      "when": 1798067738806,
+      "tag": "0046_coco_unico_historias_livro_sem_lume_sem_tema_proibido",
+      "breakpoints": true
+    },
+    {
+      "idx": 46,
+      "version": "6",
+      "when": 1798067995037,
+      "tag": "0047_fragmento_memoria_repetido_do_bento_sai",
+      "breakpoints": true
+    },
+    {
+      "idx": 47,
+      "version": "6",
+      "when": 1798068101903,
+      "tag": "0048_sem_complemento_apos_travessao",
+      "breakpoints": true
+    },
+    {
+      "idx": 48,
+      "version": "6",
+      "when": 1798068242140,
+      "tag": "0049_pensamentos_sem_genero_religiao_politica",
+      "breakpoints": true
+    },
+    {
+      "idx": 49,
+      "version": "6",
+      "when": 1798069553320,
+      "tag": "0050_verdade_arquivada_unicidade_20_runs",
+      "breakpoints": true
+    },
+    {
+      "idx": 50,
+      "version": "6",
+      "when": 1798071990381,
+      "tag": "0051_conclusao_pendente_confirmacao_npc",
+      "breakpoints": true
+    },
+    {
+      "idx": 51,
+      "version": "6",
+      "when": 1798075177559,
+      "tag": "0052_salao_aberto_com_farrapa_e_labaredas_e_pedido_por_cliques",
+      "breakpoints": true
+    },
+    {
+      "idx": 52,
+      "version": "6",
+      "when": 1798079672470,
+      "tag": "0053_preferencias_de_som_no_servidor",
+      "breakpoints": true
+    },
+    {
+      "idx": 53,
+      "version": "6",
+      "when": 1798080852990,
+      "tag": "0054_amoras_espectrais_pega_na_geladeira",
+      "breakpoints": true
+    },
+    {
+      "idx": 54,
+      "version": "6",
+      "when": 1798086764069,
+      "tag": "0055_ordem_da_guardia_e_teto_de_um_minuto_por_cenario",
+      "breakpoints": true
+    },
+    {
+      "idx": 55,
+      "version": "6",
+      "when": 1798145333801,
+      "tag": "0056_pedido_fechado_por_id_da_mensagem",
+      "breakpoints": true
+    },
+    {
+      "idx": 56,
+      "version": "6",
+      "when": 1798146292166,
+      "tag": "0057_remove_npcs_inventados_sem_aprovacao",
+      "breakpoints": true
+    },
+    {
+      "idx": 57,
+      "version": "6",
+      "when": 1798146424022,
+      "tag": "0058_apaga_registros_dos_npcs_inventados",
+      "breakpoints": true
+    },
+    {
+      "idx": 58,
+      "version": "6",
+      "when": 1798152098386,
+      "tag": "0059_labaredas_vira_lume",
+      "breakpoints": true
+    },
+    {
+      "idx": 59,
+      "version": "6",
+      "when": 1798152743953,
+      "tag": "0060_todos_lugares_e_npcs_liberados_nesta_run",
+      "breakpoints": true
+    },
+    {
+      "idx": 60,
+      "version": "6",
+      "when": 1798156167408,
+      "tag": "0061_pais_confirma_com_familiar",
+      "breakpoints": true
+    },
+    {
+      "idx": 61,
+      "version": "6",
+      "when": 1798156167408,
+      "tag": "0062_lume_vira_seu_brasa",
+      "breakpoints": true
+    },
+    {
+      "idx": 62,
+      "version": "6",
+      "when": 1798156167408,
+      "tag": "0063_arvore_bendita",
+      "breakpoints": true
+    },
+    {
+      "idx": 63,
+      "version": "6",
+      "when": 1798157110853,
+      "tag": "0064_identidade_so_notifica_dado_novo_descoberto",
+      "breakpoints": true
+    },
+    {
+      "idx": 64,
+      "version": "6",
+      "when": 1798264998222,
+      "tag": "0065_homem_rico_na_rua_e_parada_de_5_segundos",
+      "breakpoints": true
+    }
+  ]
+}

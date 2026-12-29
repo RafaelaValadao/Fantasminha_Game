@@ -1,0 +1,227 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+/* Primeira versão de fonte do projeto, de volta a pedido da Rafa
+   (22/12/2026, depois de testar Roboto, Pixelify Sans, VCR OSD Mono,
+   Perfect DOS VGA 437 e Pixelta): VT323 (Peter Hull) nos títulos,
+   relógio e timestamps, Nunito (Vernon Adams e outros) no texto
+   corrido. As duas são OFL e vão embutidas no próprio artefato, sem
+   depender de CDN (ver DATA-PLAN.md). A escala é um pouco maior que a
+   padrão do Tailwind porque a VT323 tem x-height pequeno. */
+@font-face {
+  font-family: "VT323";
+  src: url("./assets/fonts/VT323.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito";
+  src: url("./assets/fonts/Nunito.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito";
+  src: url("./assets/fonts/Nunito-Italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@theme {
+  --text-xs: 13px;
+  --text-xs--line-height: 18px;
+  --text-sm: 15px;
+  --text-sm--line-height: 21px;
+  --text-base: 17px;
+  --text-base--line-height: 25px;
+  --text-lg: 20px;
+  --text-lg--line-height: 28px;
+  --text-xl: 24px;
+  --text-xl--line-height: 30px;
+  --text-2xl: 28px;
+  --text-2xl--line-height: 34px;
+  --text-3xl: 34px;
+  --text-3xl--line-height: 40px;
+  /* VT323 no que é pixel (títulos, relógio, timestamps) e Nunito no
+     resto, como na primeira versão — sempre com escrita
+     gramaticalmente correta, maiúsculas, minúsculas e acentos. */
+  --font-pixel: "VT323", "Nunito", monospace;
+  --font-body: "Nunito", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #1b1035;
+  --bg-deep: #120a26;
+  --surface: #2a1a52;
+  --surface-2: #35216a;
+  --text: #ede9fe;
+  --dim: #b7a8e8;
+  --border: #4c348f;
+  --accent: #5eead4;
+  --accent-2: #f472b6;
+  --violet: #7c3aed;
+  --lilac: #c4b5fd;
+  --on-accent: #06231d;
+  --radius: 14px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+  /* Cabeçalho fixo do celular/tablet (abaixo de lg): a cena tem a
+     largura máxima da tela (proporção 8/5), com teto de altura para
+     telas largas e baixas — ex.: tablet com a lista de chats aberta
+     do lado — não tomarem a tela toda nem empurrarem os botões para
+     cima da animação. Os botões das abas têm altura fixa (duas
+     fileiras de 3rem + respiros = 8.375rem) e param logo abaixo da
+     cena; o resto rola por baixo até o fim do conteúdo. */
+  --cena-mobile-altura: min(62.5vw, 44dvh);
+  --cabecalho-fixo: calc(var(--cena-mobile-altura) + 8.375rem);
+}
+
+/* A página em si nunca rola, em nenhuma plataforma: quem rola é só o
+   conteúdo interno (no celular, por baixo da cena e dos botões fixos;
+   no PC, dentro de cada aba), e a rolagem para no fim do conteúdo,
+   sem espaço vazio depois. */
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  /* Sem negrito/itálico sintéticos: a VT323 só tem o peso regular e
+     borraria os pixels; a Nunito já traz os pesos de verdade. */
+  font-synthesis: none;
+  letter-spacing: 0;
+  line-height: 1.5;
+  background: var(--bg);
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+.font-pixel {
+  font-family: var(--font-pixel);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+.pixelated {
+  image-rendering: pixelated;
+}
+
+/* Barras de necessidade: blocos pixelados */
+.need-bar {
+  background:
+    repeating-linear-gradient(
+      to right,
+      transparent 0,
+      transparent 9px,
+      rgba(18, 10, 38, 0.55) 9px,
+      rgba(18, 10, 38, 0.55) 11px
+    ),
+    var(--bar-color, var(--accent));
+  transition: width 0.8s ease;
+}
+
+@keyframes floaty {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+.floaty {
+  animation: floaty 3.2s ease-in-out infinite;
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+.pulse-soft {
+  animation: pulse-soft 1.6s ease-in-out infinite;
+}
+
+/* Contador verde de novidades das abas: surge com um pulo discreto */
+@keyframes badge-pop {
+  0% { transform: scale(0.4); }
+  60% { transform: scale(1.18); }
+  100% { transform: scale(1); }
+}
+.badge-pop {
+  animation: badge-pop 0.35s ease;
+}
+
+/* Nova alma piscando depois do "não" no popup do resumo do final: a
+   praça fica estável, só com os vaga-lumes, e o botão chama a Guardiã
+   até ela decidir clicar. */
+@keyframes nova-alma-piscando {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 16px rgba(124, 58, 237, 0.55);
+  }
+  50% {
+    opacity: 0.45;
+    box-shadow: 0 0 30px rgba(46, 230, 107, 0.85);
+  }
+}
+.nova-alma-piscando {
+  animation: nova-alma-piscando 1.1s ease-in-out infinite;
+}
+
+/* Pista puxada pelo aviso "Pista guardada" (Rafa, 26/12/2026): o
+   item da Descobertas para onde a Guardiã foi levada fica verdinho
+   igual ao item novo descoberto da Coleção (fundo verde
+   translúcido, borda verde) e PISCANDO, para ela achar a pista de
+   olho sem caçar na lista. Pisca SÓ 2 vezes e para (Rafa,
+   26/12/2026): a animação roda exatamente 2 ciclos de 0,9s e o
+   destaque sai junto, no mesmo tempo, pelo efeito no App.tsx. */
+@keyframes pista-piscando {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 14px rgba(46, 230, 107, 0.35);
+  }
+  50% {
+    opacity: 0.55;
+    box-shadow: 0 0 28px rgba(46, 230, 107, 0.8);
+  }
+}
+.pista-piscando {
+  animation: pista-piscando 0.9s ease-in-out 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floaty, .pulse-soft, .badge-pop, .nova-alma-piscando, .pista-piscando { animation: none; }
+  .need-bar { transition: none; }
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+}
+
+/* Véu roxo ao mudar de cenário (entrar/sair de um lugar) */
+@keyframes scene-transition {
+  0% { opacity: 0; }
+  18% { opacity: 1; }
+  72% { opacity: 1; }
+  100% { opacity: 0; }
+}
+.scene-transition {
+  animation: scene-transition 1.4s ease forwards;
+}
+@media (prefers-reduced-motion: reduce) {
+  .scene-transition { animation: none; opacity: 0; }
+}

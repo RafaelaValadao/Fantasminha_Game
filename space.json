@@ -1,0 +1,8 @@
+{
+  "description": "Um mundinho privado e interativo de um fantasminha que vive num cemitério, com interface visual, necessidades, decisões autônomas e um livro mortuário para comunicação por texto.",
+  "entry": "client/dist/index.html",
+  "name": "Fantasminha",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "fantasminha"
+}

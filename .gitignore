@@ -1,0 +1,12 @@
+node_modules/
+dist/
+app.db
+*.db
+*.sqlite
+.env
+.env.*
+audits/
+.harness/
+.space-build/
+.space-build-cloudflare/
+.space-build-cvm/
