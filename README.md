@@ -45,11 +45,6 @@ TypeScript · React · Bun · pixel art drawn entirely in code, no external asse
 In active development, made with lots of love (and a few hauntings) 🖤💜
 Created by **Rafaela Frederico** — GitHub: github.com/RafaelaValadao · LinkedIn: linkedin.com/in/rafaelafrederico
 
-## 📜 License
-
-© Rafaela Frederico — All rights reserved.
-The characters, texts and art of Fantasminha belong to the author. Talk to her before reusing any part of it. 👻
-
 ---
 💜 🖤 👻 💀 ⚰️ 🕯️ 🌙 🖤 💜
 *rest in peace... but only after you find out who you were* 🪦
@@ -66,3 +61,8 @@ For the Windows standalone version (in development):
 - **Internet:** not required to play — the game runs fully offline and your save stays on your own PC 🖤
 
 Fantasminha is a tiny pixel-art game drawn entirely in code, with no heavy assets — if your PC runs Windows 10, it almost certainly runs him. 👻
+
+## 📜 License
+
+© Rafaela Frederico — All rights reserved.
+The characters, texts and art of Fantasminha belong to the author. Talk to her before reusing any part of it. 👻
